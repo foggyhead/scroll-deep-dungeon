@@ -54,6 +54,26 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key
 
 4. Restart the dev server. Survival times are submitted on win and shown in the **High scores** leaderboard.
 
+## Deploy
+
+The app is ready to deploy. Recommended for Next.js:
+
+### Vercel (recommended)
+
+1. Go to [vercel.com](https://vercel.com) and sign in with GitHub.
+2. **Add New Project** → import **foggyhead/scroll-deep-dungeon**.
+3. Leave build settings as default (`npm run build`, output: Next.js).
+4. If you use the leaderboard, add env vars in Project Settings → Environment Variables:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+5. Deploy. Future pushes to `main` will auto-deploy.
+
+### Netlify
+
+1. [netlify.com](https://netlify.com) → Add new site → Import from Git → choose this repo.
+2. Build command: `npm run build`, publish directory: `.next` (use the Next.js preset if offered).
+3. Add the same Supabase env vars in Site settings → Environment variables.
+
 ## Design doc
 
 See [docs/plans/2025-03-01-scroll-deep-dungeon-design.md](docs/plans/2025-03-01-scroll-deep-dungeon-design.md).
